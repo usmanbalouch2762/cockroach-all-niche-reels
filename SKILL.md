@@ -168,6 +168,57 @@ Har example original hai, copy-paste ke liye nahi — user ke topic par naya lik
 - Lyrics user ke apne/original; kisi singer ke same lyrics copy nahi.
   Auto-captions har line proofread.
 
+## User-provided reference workflow (2026-12-27, user order)
+
+**Har niche ki reel is tareeqay se banegi:** user khud provide karega —
+(1) **reference video** (style sample), (2) **clips** (asal footage),
+(3) **background music**, (4) **text** (hook/list/captions/payoff ke alfaaz).
+Editor ka kaam: reference ki editing style ko user ke clips+music+text par
+match karke reel banana. Yehi default intake hai; kuch missing ho to
+pehle wohi maango, khud se invent mat karo.
+
+### Intake checklist (kaam shuru karne se pehle)
+- Reference video mila? Niche/topic kya hai? Duration target?
+- Clips: kitne, kis order mein, koi clip lazmi first/last?
+- Music: file mili, kahan se start, beat drop kahan hai?
+- Text: exact alfaaz user ke diye hue — spelling/line-break waisi hi rakho,
+  sirf ghalti nazar aye to pehle batao, khud badal kar ship mat karo.
+- Caption version chahiye, no-caption, ya dono?
+- Kuch missing ho (music/text/clip kam) to ek short message mein saaf
+  batao kya chahiye; adhoora guess karke final mat banao.
+
+### Reference analysis (pehle dekho, phir edit karo)
+Reference ko frame/audio level par study karo, sirf title/thumbnail par nahi:
+1. ffprobe: duration, resolution, fps, audio loudness (LUFS + mean volume).
+2. Frames start/mid/end + har cut par: shot count, cut pace (seconds/shot),
+   camera movement, grade/colour, text placement/size/style, payoff style.
+3. Text beats: hook kab ata hai, list/captions kis timing par badalte hain,
+   black card/white box hai ya nahi, last frame kaisa hai.
+4. Music: tempo/beat, cuts beat par hain ya dialogue par, fade in/out.
+5. Ek line mein style summary likho (template A-E mein se konsa, grade konsa,
+   text placement konsi) — phir usi ko match karo.
+Honest coverage: reference full dekha ya sample, report mein saaf batao.
+
+### Matching rules
+- Reference = **style only**: cut pace, text system, grade, beat timing,
+  template structure match karo. Reference ke clips, faces, lyrics, quotes,
+  jokes, watermark/logo kabhi copy nahi — footage/text/music user ka apna.
+- User ka text exact rakho; list items reference ki timing par accumulate
+  karo, payoff reference jaisa (white box / black card / freeze) lekin
+  alfaaz user ke.
+- Music user ki di hui: beat par cuts, -14 LUFS normalize, last 0.5s fade.
+  Music copyrighted lage to batao, platform mute/strike risk warn karo.
+- Clips kam hon to shot repeat/slow mat karo chup chaap — pehle batao
+  kitne aur chahiye, ya duration chhota rakho.
+- Niche reference se alag ho (masalan fitness reference, hotel clips):
+  style system same, grade niche table se badlo, text user ka.
+
+### Sample-first rule
+- Naya reference/niche pehli dafa aye to pehle **~10s sample** bana kar
+  user ki pick lo, phir poori reel. Pasand aya style lock kar do —
+  agli reels usi locked style mein, dobara sample nahi.
+- Sample/final dono WhatsApp par chhoti MP4 attachment, link nahi.
+
 ## Edit workflow (har niche)
 
 1. ffprobe inputs (duration/res/fps/audio). Silent/empty audio pehle reject.
